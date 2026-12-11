@@ -1,5 +1,6 @@
 # activate the Python environment (needed once per terminal)
 source ../../.venv/bin/activate
 
-# run
-python env.py
+# run env:
+python env_house.py
+python env_random.py --seed 7             :ALtijd dezelfde scene voor dezelfde seed nummer.
