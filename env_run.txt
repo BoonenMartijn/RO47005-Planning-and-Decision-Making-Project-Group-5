@@ -1,0 +1,5 @@
+# activate the Python environment (needed once per terminal)
+source ../../.venv/bin/activate
+
+# run
+python env.py
