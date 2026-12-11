@@ -1,0 +1,4 @@
+# created automatically by big_robot.py (contains paths specific to this computer)
+mobilePanda_big.urdf
+# Python cache
+__pycache__/
